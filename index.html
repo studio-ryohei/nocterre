@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOCTERRE</title>
+
+    <style>
+body {
+    margin: 0;
+    background-color: #080808;
+    color: white;
+    font-family: Georgia, serif;
+}
+
+.hero {
+    height: 100vh;
+    background-image: url("Unknown-6.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding-left: 7%;
+    box-sizing: border-box;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 60px;
+    letter-spacing: 12px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #c9a96e;
+    font-size: 22px;
+    letter-spacing: 5px;
+}
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 60px;
+            font-weight: normal;
+            letter-spacing: 15px;
+        }
+
+        p {
+            font-size: 22px;
+            letter-spacing: 6px;
+            color: #c9a96e;
+        }
+    @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1, p {
+    animation: fadeIn 2s ease-out;
+}.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 40px;
+    border: 1px solid #c9a96e;
+    color: #c9a96e;
+    text-decoration: none;
+    letter-spacing: 3px;
+    transition: 0.5s;
+}
+
+.button:hover {
+    background-color: #c9a96e;
+    color: black;
+}html {
+    scroll-behavior: smooth;
+}
+
+#product {
+    margin-top: 0;
+    background-color: #111111;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#product img {
+    width: 450px;
+    max-width: 100%;
+}
+
+#product h2 {
+    font-size: 35px;
+    letter-spacing: 8px;
+    font-weight: normal;
+}
+
+#product h3 {
+    font-size: 28px;
+    letter-spacing: 5px;
+    font-weight: normal;
+}header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 7%;
+    box-sizing: border-box;
+
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid #333;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    letter-spacing: 6px;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 40px;
+    font-size: 14px;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c9a96e;
+}
+
+#product {
+    scroll-margin-top: 80px;
+}#mainImage {
+    width: 350px;
+    max-width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    background-color: #080808;
+}
+
+.thumbnails {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+#product .thumbnails img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 1px solid #444;
+    transition: 0.3s;
+}
+
+#product .thumbnails img:hover {
+    border-color: #c9a96e;
+    transform: scale(1.1);
+}@media screen and (max-width: 768px) {
+
+    header {
+        height: 65px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    nav a {
+        font-size: 10px;
+        margin-left: 10px;
+        letter-spacing: 1px;
+    }
+
+    .hero {
+        min-height: 100svh;
+        height: auto;
+        background-position: 65% center;
+        background-image:
+            linear-gradient(
+                rgba(0,0,0,0.2),
+                rgba(0,0,0,0.8)
+            ),
+            url("Unknown-6.png");
+
+        align-items: center;
+        justify-content: flex-end;
+        padding: 100px 15px 80px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(24px, 8vw, 36px);
+        letter-spacing: 5px;
+    }
+
+    .hero p {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    .button {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+
+    #product {
+        padding: 60px 15px;
+        scroll-margin-top: 65px;
+    }
+
+    #product h2 {
+        font-size: 22px;
+        letter-spacing: 3px;
+    }
+
+    #product h3 {
+        font-size: 20px;
+        letter-spacing: 2px;
+    }
+
+    #product p {
+        font-size: 15px;
+        letter-spacing: 2px;
+    }
+
+    #product .thumbnails img {
+        width: 65px;
+        height: 65px;
+    }
+}@media screen and (max-width: 768px) {
+
+    nav a {
+        font-size: 12px;
+        letter-spacing: 1px;
+        margin-left: 12px;
+        display: inline-block;
+        padding: 12px 0;
+    }
+
+    #product {
+        padding-top: 80px;
+    }
+
+    #product h2 {
+        margin-bottom: 35px;
+    }
+}#product .thumbnails img {
+    opacity: 0.6;
+    transition: all 0.4s ease;
+}
+
+#product .thumbnails img:hover {
+    opacity: 1;
+}
+
+#product .thumbnails img.active {
+    border: 1px solid #c9a96e;
+    opacity: 1;
+    box-shadow: 0 0 10px #c9a96e55;
+}
+
+#mainImage {
+    transition: opacity 0.8s ease;
+}#cart {
+    background-color: #080808;
+    text-align: center;
+    padding: 100px 20px;
+    scroll-margin-top: 80px;
+}
+
+#cart h2 {
+    font-size: 28px;
+    letter-spacing: 5px;
+    font-weight: normal;
+}
+
+button.button {
+    background-color: transparent;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+button.button:hover {
+    background-color: #c9a96e;
+    color: black;
+}
+</style>
+</head>
+<body>
+    <header>
+    <div class="logo">NOCTERRE</div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#product">COLLECTION</a>
+        <a href="#cart">
+    🛒 <span id="cartCount">0</span>
+</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <h1>NOCTERRE</h1>
+
+    <p>静かに、差をつけろ。</p>
+
+    <a href="#product" class="button">VIEW COLLECTION</a>
+
+</section>
+    <section id="product">
+    <h2>THE COLLECTION</h2>
+
+<img id="mainImage"
+     src="product.png"
+     alt="腕時計本体">
+
+<div class="thumbnails">
+
+   <img src="product.png"
+     alt="腕時計本体"
+     class="active"
+     onclick="changeImage(this)">
+
+    <img src="business.png"
+         alt="ビジネスシーン"
+         onclick="changeImage(this)">
+
+    <img src="drive.png"
+         alt="ドライブシーン"
+         onclick="changeImage(this)">
+
+</div>
+    <h3>NOCTERRE CLASSIC</h3>
+
+    <p>洗練された大人のための一本。</p>
+
+    <p>¥128,000（税込）</p>
+<button class="button" onclick="addToCart()">
+    ADD TO CART
+</button>
+
+</section>
+
+<section id="cart">
+    
+    <h2>SHOPPING CART</h2>
+
+    <p>NOCTERRE CLASSIC</p>
+
+    <p>数量：<span id="quantity">0</span></p>
+
+    <button class="button" onclick="removeOne()">
+        −
+    </button>
+
+    <button class="button" onclick="addToCart()">
+        ＋
+    </button>
+
+    <p>合計金額</p>
+
+    <p>¥<span id="totalPrice">0</span></p>
+
+    <button class="button" onclick="clearCart()">
+        カートを空にする
+    </button>
+
+</section>
+<script>
+    let imageTimer;
+
+    function changeImage(image) {
+
+        const mainImage =
+            document.getElementById("mainImage");
+
+        const thumbnails =
+            document.querySelectorAll(".thumbnails img");
+
+        thumbnails.forEach(function(item) {
+            item.classList.remove("active");
+        });
+
+        image.classList.add("active");
+
+        clearTimeout(imageTimer);
+
+        mainImage.style.opacity = 0;
+
+        imageTimer = setTimeout(function() {
+
+            mainImage.src = image.src;
+            mainImage.alt = image.alt;
+            mainImage.style.opacity = 1;
+
+        }, 800);
+    }let quantity = 0;
+const price = 128000;
+
+function updateCart() {
+
+    document.getElementById("quantity").textContent =
+        quantity;
+
+    document.getElementById("cartCount").textContent =
+        quantity;
+
+    document.getElementById("totalPrice").textContent =
+        (quantity * price).toLocaleString("ja-JP");
+}
+
+function addToCart() {
+    quantity++;
+    updateCart();
+}
+
+function removeOne() {
+    if (quantity > 0) {
+        quantity--;
+    }
+
+    updateCart();
+}
+
+function clearCart() {
+    quantity = 0;
+    updateCart();
+}
+</script>
+</body>
+</html>
