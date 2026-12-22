@@ -150,7 +150,7 @@ nav a:hover {
 #product {
     scroll-margin-top: 80px;
 }#mainImage {
-    width: 350px;
+    width: 450px;
     max-width: 100%;
     aspect-ratio: 4 / 5;
     object-fit: contain;
@@ -307,6 +307,33 @@ button.button {
 button.button:hover {
     background-color: #c9a96e;
     color: black;
+}#movieModal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+#moviePlayer {
+    width: 90%;
+    max-width: 450px;
+    max-height: 90vh;
+    border: 1px solid #c9a96e;
+}
+
+#closeMovie {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+    z-index: 2001;
 }
 </style>
 </head>
@@ -330,6 +357,9 @@ button.button:hover {
     <p>静かに、差をつけろ。</p>
 
     <a href="#product" class="button">VIEW COLLECTION</a>
+    <button class="button" onclick="openMovie()">
+    ▶ CMを見る
+</button>
 
 </section>
     <section id="product">
@@ -391,6 +421,17 @@ button.button:hover {
     </button>
 
 </section>
+<div id="movieModal">
+
+    <button id="closeMovie" onclick="closeMovie()">
+        ×
+    </button>
+
+    <video id="moviePlayer" controls playsinline>
+        <source src="NOCTERRE_CM_01.mp4">
+    </video>
+
+</div>
 <script>
     let imageTimer;
 
@@ -450,6 +491,24 @@ function removeOne() {
 function clearCart() {
     quantity = 0;
     updateCart();
+}function openMovie() {
+    const modal = document.getElementById("movieModal");
+    const video = document.getElementById("moviePlayer");
+
+    modal.style.display = "flex";
+    video.currentTime = 0;
+    video.play().catch(error => {
+        console.error("動画を再生できません", error);
+    });
+}
+
+function closeMovie() {
+    const modal = document.getElementById("movieModal");
+    const video = document.getElementById("moviePlayer");
+
+    video.pause();
+    video.currentTime = 0;
+    modal.style.display = "none";
 }
 </script>
 </body>
